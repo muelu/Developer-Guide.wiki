@@ -30,13 +30,13 @@ Welcome to the Developer-Guide wiki!
    * gdb
    * parallel
 
-* Checking in code [JHU]
+* Checking in code [**JHU**]
    * basic checkin script setup
    * useful options
    * using a remote machine to do the checkin
    * what to do if an unrelated test fails
 
-## Communication [JHU]
+## Communication [**JHU**]
  * Mailing lists
      * dev lists
      * regression lists (including geminga)
