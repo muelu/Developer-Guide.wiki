@@ -4,19 +4,19 @@ Welcome to the Developer-Guide wiki!
 
 ## Introduction
 
-* Introduction to Xpetra (Luc?)
+* Introduction to Xpetra [**LB**]
    * Link to jupyter notebooks
 
-* First steps in MueLu
+* First steps in MueLu [**TAW**]
    * Link to jupyter notebooks
 
-* Muemex - Matlab interface to !MueLu
+* Muemex - Matlab interface to !MueLu [**CMS**]
 
 ## Developer environment
 
 * git
     * checking out Trilinos
-    * useful git commands
+    * useful git commands [**ALL**]
     * external resources
 
 * building
@@ -24,19 +24,19 @@ Welcome to the Developer-Guide wiki!
    * required TPLs
    * cmake configuration
    * external resources
-   * how to build on HPC machines
+   * how to build on HPC machines [**JHU,CMS**]
 
 * debugging
    * gdb
    * parallel
 
-* Checking in code
+* Checking in code [JHU]
    * basic checkin script setup
    * useful options
    * using a remote machine to do the checkin
    * what to do if an unrelated test fails
 
-## Communication
+## Communication [JHU]
  * Mailing lists
      * dev lists
      * regression lists (including geminga)
@@ -44,7 +44,7 @@ Welcome to the Developer-Guide wiki!
      * teams
 
 ## Testing
- * how to write a unit test
+ * how to write a unit test [**CMS**]
  * MueLu's cdash dashboard
      * different tracks (nightly, experimental, etc.)
  * how to set up nightly testing on a new machine
