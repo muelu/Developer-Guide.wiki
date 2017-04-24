@@ -10,7 +10,7 @@ Welcome to the Developer-Guide wiki!
 * First steps in MueLu [**TAW**]
    * Link to jupyter notebooks
 
-* Muemex - Matlab interface to !MueLu [**CMS**]
+* [MueMex: The Matlab Interface to MueLu](https://github.com/muelu/Developer-Guide/wiki/Muemex) [**CMS**]
 
 ## Developer environment
 
