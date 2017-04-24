@@ -25,6 +25,8 @@ Welcome to the Developer-Guide wiki!
    * cmake configuration
    * external resources
    * how to build on HPC machines [**JHU,CMS**]
+      * Hint: The SEMS modules will not help you.
+
 
 * debugging
    * gdb
