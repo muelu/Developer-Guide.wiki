@@ -14,7 +14,7 @@ Welcome to the Developer-Guide wiki!
 
 ## Developer environment
 
-* [Using git](https://github.com/muelu/Developer-Guide/wiki/git) [**JHU**]
+* [Using git](https://github.com/muelu/Developer-Guide/wiki/Using-git) [**JHU**]
 
 * building
    * SEMS modules
