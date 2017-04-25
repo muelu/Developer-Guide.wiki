@@ -2,6 +2,8 @@ Welcome to the Developer-Guide wiki!
 
 # Draft outline of Developer wiki
 
+Github markdown doesn't provide anyway of generating TOC's on individual pages.  There is a browser add-on solution that works pretty well on Firefox: https://github.com/arthurhammer/github-toc.
+
 ## Introduction
 
 * Introduction to Xpetra [**LB**]
