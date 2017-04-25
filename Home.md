@@ -14,10 +14,7 @@ Welcome to the Developer-Guide wiki!
 
 ## Developer environment
 
-* git
-    * checking out Trilinos
-    * useful git commands [**ALL**]
-    * external resources
+* [Using git](https://github.com/muelu/Developer-Guide/wiki/git) [**JHU**]
 
 * building
    * SEMS modules
