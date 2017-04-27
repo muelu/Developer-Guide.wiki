@@ -10,3 +10,7 @@ debugging
 checking code  
 
 ### Communication
+Mailing lists  
+github issues
+
+### Testing
