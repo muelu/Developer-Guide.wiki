@@ -54,3 +54,46 @@ To disable certain tests in checkin-script:
 ```
 checkin-test.py --ctest-timeout=600 --st-extra-builds=MPI_SS_DEBUG,SERIAL_SS_RELEASE --do-all -j 16 --push --ctest-options="-E '(Belos_pseudo_ptfqmr_hb_1_MPI_4|Belos_pseudo_ptfqmr_hb_3_MPI_4)'"
 ```
+
+## How to setup separate development and checkin repositories ##
+The goal is to be able to work on the development repository while the checkin script is running on a separate repository.
+The workflow described here transfer local commits of the development repository to the checkin repository.
+Repositories can either be set on the same machine or on two different machines.
+In the following, the development machine is called DEV, checkin machine is called CHECK.
+Your development repository is ```DEV:~/dev/Trilinos```
+
+```kinit``` can be used to avoid repeatedly entering your password.
+
+### Setting up the environment on CHECK ###
+To create the checkin repository:
+```
+git clone software.sandia.gov:/space/git/Trilinos
+```
+
+To create an alias referring to your development repository (optional):
+```
+git remote add dev DEV:~/dev/Trilinos
+```
+Notes:
+ * 'dev' is the alias name of DEV:~/dev/Trilinos
+ * ```git remote add``` adds a remote repository that you can either push to or pull from.
+ * ```git remote add``` can also be used on the development repository to create an alias to the checkin repository
+
+### Daily workflow ###
+
+On DEV: update repository first to avoid merging problems
+   ```
+   git pull --rebase
+   ```
+
+On CHECK:
+ * update repository first to avoid merging problems
+ * transfer your commit from your dev repository to the checkin script repository
+ * run the check-in script
+```
+git pull --rebase
+git pull dev master #or git pull DEV:~/dev/Trilinos master
+cd CHECKIN; ../checkin-test.py [your usual options]
+```
+
+Note: it's also possible to push from DEV to CHECK instead of pulling from CHECK.
