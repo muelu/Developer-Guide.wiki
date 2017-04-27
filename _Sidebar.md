@@ -7,7 +7,7 @@ MueLu
 [using git](https://github.com/muelu/Developer-Guide/wiki/Using-git)  
 building  
 debugging  
-checking code  
+[checking code](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script)  
 
 ### Communication
 Mailing lists  
