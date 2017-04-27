@@ -14,3 +14,6 @@ Mailing lists
 github issues
 
 ### Testing
+unit-tests  
+cdash dashboard
+nightly tests
