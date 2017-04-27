@@ -31,7 +31,7 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
    * gdb
    * parallel
 
-* Checking in code [**JHU**]
+* [Checking in code](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script) [**JHU**]
    * basic checkin script setup
    * useful options
    * using a remote machine to do the checkin
