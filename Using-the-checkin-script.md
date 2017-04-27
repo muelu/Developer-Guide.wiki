@@ -97,3 +97,7 @@ cd CHECKIN; ../checkin-test.py [your usual options]
 ```
 
 Note: it's also possible to push from DEV to CHECK instead of pulling from CHECK.
+
+## External resources ##
+
+https://github.com/trilinos/Trilinos/wiki/Policies-|-Safe-Checkin-Testing
