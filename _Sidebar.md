@@ -4,7 +4,7 @@ MueLu
 [MueMex](https://github.com/muelu/Developer-Guide/wiki/Muemex)  
 
 ### Developer environement
-git  
+[using git](https://github.com/muelu/Developer-Guide/wiki/Using-git)  
 building  
 debugging  
 checking code  
