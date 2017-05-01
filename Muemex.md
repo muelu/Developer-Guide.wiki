@@ -179,42 +179,42 @@ setup mode call and is optional.  If h is provided, that
 problem is cleaned up.  If the option is not provided all currently
 set up problems are cleaned up.
 
-\subsection{Status Mode}
+## Status Mode
 Status mode is called as follows:
-\begin{lstlisting}[language=Matlab]
-  >> muelu('status'[, h])
-\end{lstlisting}
-The parameter \texttt{h} is a problem handle returned by the
-setup mode call and is optional.  If \texttt{h} is provided, status
+
+    >> muelu('status'[, h])
+
+The parameter h is a problem handle returned by the
+setup mode call and is optional.  If h is provided, status
 information for that problem is printed.  If the option is not provided all currently
 set up problems have status information printed.
 
-\subsection{Get Mode}
+## Get Mode
 Get mode is called as follows:
-\begin{lstlisting}[language=Matlab]]
-  >> muelu('get', h, level, fieldName[, typeHint])
-\end{lstlisting}
-The parameter \texttt{h} is the problem handle, and \texttt{level}
+
+    >> muelu('get', h, level, fieldName[, typeHint])
+
+The parameter h is the problem handle, and level
 is an integer that identifies the level within the hierarchy containing
-the desired data. \texttt{fieldName} is a string that identifies the
-field within the level, e.g. 'Nullspace'. \texttt{typeHint} is an optional
+the desired data. fieldName is a string that identifies the
+field within the level, e.g. 'Nullspace'. typeHint is an optional
 parameter that tells MueMex what data type to expect from the level. This
 is a string, with possible values 'matrix', 'multivector', 'lovector' (ordinal
-vector), or 'scalar'. MueMex will attempt to guess the type from \texttt{fieldName}
-but \texttt{typeHint} may be required.
+vector), or 'scalar'. MueMex will attempt to guess the type from fieldName
+but typeHint may be required.
 
-\subsection{Tips and Tricks }\label{sec:muemex:tips}
+## Tips and Tricks
 
 Internally, MATLAB represents all data as doubles unless you go
-through efforts to do otherwise.  \muemex detects integer parameters by
+through efforts to do otherwise.  Muemex detects integer parameters by
 a relative error test, seeing if the relative difference between the
-value from MATLAB and the value of the \texttt{int}-typecast value are
-less than 1e-15.  Unfortunately, this means that \muemex will choose the
+value from MATLAB and the value of the int-typecast value are
+less than 1e-15.  Unfortunately, this means that Muemex will choose the
 incorrect type for parameters which are doubles that happen to have an
 integer value (a good example of where this might happen would be the parameter
-`smoother Chebyshev: alpha', which defaults to 30.0).  Since \muemex does no
+`smoother Chebyshev: alpha', which defaults to 30.0).  Since Muemex does no
 internal typechecking of
-parameters (it uses \muelu's internal checks), it has no way of detecting
+parameters (it uses MueLu's internal checks), it has no way of detecting
 this conflict.  From the user's perspective, avoiding this is as
 simple as adding a small perturbation (greater than a relative 1e-15)
 to the parameter that makes it non-integer valued.
