@@ -65,43 +65,43 @@ must be compiled with the _-fPIC_ option.  This necessitates adding:
 to the cmake configure line.
 
 The additional linker flags specified in _Trilinos_EXTRA_LINK_FLAGS_ may slightly vary depending on the system and the exact configuration. But the given parameters may work for most Linux based systems.
-If you encounter an error message like _Target "muemex.mexa64" links to item "-Wl,-rpath-link,/opt/matlab/bin/glnxa64 " which has leading or trailing whitespace._ you have to add some options to the _Trilinos_EXTRA_LINK_FLAGS_ variable. At least adding \texttt{-lm} should be safe and fix the error message.
+If you encounter an error message like _Target "muemex.mexa64" links to item "-Wl,-rpath-link,/opt/matlab/bin/glnxa64 " which has leading or trailing whitespace._  You have to add some options to the _Trilinos_EXTRA_LINK_FLAGS_ variable. At least adding _-lm_ should be safe and fix the error message.
 
-\subsection{BLAS \& LAPACK Option \#1: Static Builds}
+##BLAS & LAPACK Option #1: Static Builds
 Trilinos does not play nicely with MATLAB's default LAPACK and BLAS on
 64-bit machines.
-If \muemex randomly crashes when you run with any Krylov method that
-has orthogonalization, chances are \muemex is finding the wrong
+If Muemex randomly crashes when you run with any Krylov method that
+has orthogonalization, chances are Muemex is finding the wrong
 BLAS/LAPACK libraries.
 This leaves you
-with one of two options.  The first is to build them both \textit{statically}
+with one of two options.  The first is to build them both _statically_
 and then specify them as follows:
-\begin{lstlisting}
+
     -D LAPACK_LIBRARY_DIRS:STRING="<path to my lapack.a>" \
     -D BLAS_LIBRARY_DIRS:STRING="<path to my blas.a>" \
-\end{lstlisting}
+
 Using static linking for LAPACK and BLAS prevents MATLAB's default libraries to take precedence.
 
-\subsection{BLAS \& LAPACK Option \#2: LD$\_$PRELOAD}
+##BLAS & LAPACK Option #2: LD_PRELOAD
 \label{sec:preload}
-The second option is to use \texttt{LD\_PRELOAD} to tell MATLAB exactly
+The second option is to use LD_PRELOAD to tell MATLAB exactly
 which libraries to use.  For this option, you can use the dynamic
 libraries installed on your system.
 Before starting MATLAB, set
-\texttt{LD\_PRELOAD} to the paths of libstdc++.so corresponding to the version of GCC used
+LD_PRELOAD to the paths of libstdc++.so corresponding to the version of GCC used
 to build Trilinos, and the paths of libblas.so and liblapack.so on your local system.
 
 For example, if you use bash, you'd do something like this
-\begin{lstlisting}
-  export LD_PRELOAD=<path>/libstdc++.so:<path>/libblas.so:<path>/liblapack.so
-  \end{lstlisting}
+
+    export LD_PRELOAD=<path>/libstdc++.so:<path>/libblas.so:<path>/liblapack.so
+
 
 For csh / tcsh, do this
-\begin{lstlisting}
-  setenv LD_PRELOAD <path>/libstdc++.so:<path>/libblas.so:<path>/liblapack.so
-\end{lstlisting}
 
-\subsection{Running MATLAB}
+    setenv LD_PRELOAD <path>/libstdc++.so:<path>/libblas.so:<path>/liblapack.so
+
+
+##Running MATLAB
 
 Before you run MATLAB you have to make sure that MATLAB is using the same libraries that have been used for compiling \muemex.
 This includes the \texttt{libstdc++.so} and depending whether you turned on/off fortran also \texttt{libgfortran.so}. Please make sure that the correct libraries and paths are declared in the \texttt{LD\_PRELOAD} variable. You can refer to section \ref{sec:preload} to see how the \texttt{LD\_PRELOAD} variable is set.
