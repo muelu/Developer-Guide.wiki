@@ -144,42 +144,38 @@ The routine returns a problem handle, h, and the operator
 complexity oc for the operator.  In addition to the standard
 options, setup mode has one unique option of its own:
 
-\choicebox{\tt Linear Algebra}{[{\tt string}] Whether to use
-  'epetra unprec', 'epetra', or 'tpetra'. Default is 'epetra' for
-  real matrix and 'tpetra' for complex matrix.}
+    **Linear Algebra** [string] Whether to use 'epetra unprec', 'epetra', or 'tpetra'. Default is 'epetra' for real matrix and 'tpetra' for complex matrix.
 
-\subsection{Solve Mode}
+## Solve Mode
 Solve mode is called as follows:
-\begin{lstlisting}[language=Matlab]
-  >> [x, its] = muelu(h[, A], b[, 'parameter', value,...])
-\end{lstlisting}
-The parameter \texttt{h} is a problem handle returned by the
-setup mode call, \texttt{A} is the sparse matrix with which to
-solve and \texttt{b} is the right-hand side.  Parameter/value pairs
+
+    >> [x, its] = muelu(h[, A], b[, 'parameter', value,...])
+
+The parameter h is a problem handle returned by the
+setup mode call, A is the sparse matrix with which to
+solve and b is the right-hand side.  Parameter/value pairs
 to configure the Belos solver are listed as above. If A is not supplied,
-the matrix provided when setting up the problem will be used. \texttt{x} is
-the solution multivector with the same dimensions as \texttt{b}, and \texttt{its}
+the matrix provided when setting up the problem will be used. x is
+the solution multivector with the same dimensions as b, and its
 is the number of iterations Belos needed to solve the problem.
 
 All of these options are taken directly from Belos, so consult its
 manual for more information. Belos output style and verbosity settings
-are implemented as enums, but can be set as strings in \muemex. For example:
+are implemented as enums, but can be set as strings in Muemex. For example:
 
-\begin{lstlisting}[language=Matlab]
-  >> x = muelu(0, b, 'Verbosity', 'Warnings + IterationDetails', ...
-                       'Output Style', 'Brief');
-\end{lstlisting}
+
+    >> x = muelu(0, b, 'Verbosity', 'Warnings + IterationDetails','Output Style', 'Brief');
 
 Verbosity settings can be separated by spaces, '+' or ','. Belos::Brief
 is the default output style.
 
-\subsection{Cleanup Mode}
+# Cleanup Mode
 Cleanup mode is called as follows:
-\begin{lstlisting}[language=Matlab]
-  >> muelu('cleanup'[, h])
-\end{lstlisting}
-The parameter \texttt{h} is a problem handle returned by the
-setup mode call and is optional.  If \texttt{h} is provided, that
+
+    >> muelu('cleanup'[, h])
+
+The parameter h is a problem handle returned by the
+setup mode call and is optional.  If h is provided, that
 problem is cleaned up.  If the option is not provided all currently
 set up problems are cleaned up.
 
