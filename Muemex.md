@@ -1,14 +1,14 @@
 Note: These instructions are taken from the MueLu User's Guide, which should be viewed as the cannonical source of this information.
 
 MueMex is MueLu's interface to the MATLAB environment. It allows access
-to a limited set of routines either \muelu as a preconditioner,
+to a limited set of routines either MueLu as a preconditioner,
 Belos as a solver and Epetra or Tpetra for data structures.
-It is designed to provide access to \muelu's aggregation and
-solver routines from MATLAB and does little else. \muemex allows users to
+It is designed to provide access to MueLu's aggregation and
+solver routines from MATLAB and does little else. Muemex allows users to
 setup and solve arbitrarily many problems, so long as memory suffices.
 More than one problem can be set up simultaneously.
 
-\section{Cmake Configure and Make}\label{sec:muemex:cmake}
+# Cmake Configure and Make
 To use \muemex, Trilinos must be configured with (at least) the
 following options:
 
