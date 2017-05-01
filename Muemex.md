@@ -119,31 +119,31 @@ If you are unsure which libraries have to be set in the LD_PRELOAD variable you 
 # Using Muemex
 Muemex is designed to be interfaced with via the MATLAB script
 muelu.m.  There are five modes in which Muemex can be run:
-\begin{enumerate}
-\item Setup Mode --- Performs the problem setup for \muelu.
-  Depending on whether or not the \texttt{Linear Algebra} option is
-  used, \muemex creates either an unpreconditioned Epetra problem,
-  an Epetra problem with \muelu, or a Tpetra problem with \muelu.
-  The default is \texttt{tpetra}. The \texttt{epetra} mode only supports
-  real-valued matrices, while \texttt{tpetra}
+
+1 Setup Mode --- Performs the problem setup for MueLu.
+  Depending on whether or not the Linear Algebra_ option is
+  used, Muemex creates either an unpreconditioned Epetra problem,
+  an Epetra problem with MueLu, or a Tpetra problem with MueLu.
+  The default is tpetra. The epetra mode only supports
+  real-valued matrices, while tpetra
   supports both real and complex and will infer the scalar type
   from the matrix passed during setup.  This call returns a problem
   handle used to reference the problem in the future, and (optionally)
   the operator complexity, if a preconditioner is being used.
-\item Solve Mode --- Given a problem handle and a right-hand side, \muemex
+1 Solve Mode --- Given a problem handle and a right-hand side, \muemex
   solves the problem specified.  Setup mode must be called before
   solve mode.
-\item Cleanup Mode --- Frees the memory allocated to internal \muelu,
+1 Cleanup Mode --- Frees the memory allocated to internal \muelu,
   Epetra and Tpetra objects.  This can be called with a particular
   problem handle, in which case it frees that problem, or without one,
   in which case all \muemex memory is freed.
-\item Status Mode --- Prints out status information on problems which
+1 Status Mode --- Prints out status information on problems which
   have been set up.  Like cleanup, it can be called with or without a
   particular problem handle.
-\item Get Mode --- Get information from a MueLu hierarchy that has been
+1 Get Mode --- Get information from a MueLu hierarchy that has been
   generated. Given the problem handle, a level number and the name of the
   field, returns the appropriate array or scalar as a MATLAB object.
-\end{enumerate}
+
 All of these modes, with the exception of status and cleanup take
 option lists which will be directly converted into
 \texttt{Teuchos::ParameterList} objects by \muemex, as key-value pairs.
