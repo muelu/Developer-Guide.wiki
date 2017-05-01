@@ -35,11 +35,9 @@ following options:
     ${TRILINOS_HOME}
 
 
-Since \muemex supports both the Epetra and Tpetra linear algebra
-libraries, you have to have both enabled in order to build \muemex.
-\begin{mycomment}
-If you turn off either Epetra or Tpetra then you will run into an error message: \textit{MueMex requires Epetra, Tpetra and MATLAB}.
-\end{mycomment}
+Since MueMex supports both the Epetra and Tpetra linear algebra
+libraries, you have to have both enabled in order to build MueMex.
+If you turn off either Epetra or Tpetra then you will run into an error message: __MueMex requires Epetra, Tpetra and MATLAB__.
 
 Most additional options can be specified as well.  It is important to
 note that \muemex does not work properly with MPI, hence MPI must be
