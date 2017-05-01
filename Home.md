@@ -12,7 +12,7 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
 * First steps in MueLu [**TAW**]
    * Link to jupyter notebooks
 
-* [MueMex: The Matlab Interface to MueLu](https://github.com/muelu/Developer-Guide/wiki/Muemex) [**CMS**]
+* [MueMex: The Matlab Interface to MueLu](https://github.com/muelu/Developer-Guide/wiki/Muemex) [**CMS; Completed**]
 
 ## Developer environment
 
