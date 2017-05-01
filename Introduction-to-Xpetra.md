@@ -8,7 +8,7 @@ Similar to the Thyra abstract interface package in Trilinos, Xpetra provides log
 
 ### Xpetra objects
 
-Xpetra has only object for Map, Matrix, Multivector. It is one to one with Tpetra except for BlockCrsTpetra object that are not available directly but there is an Xpetra wrapper around it.
+Xpetra has only object for Map, Graph, Matrix and Multivector. It is one to one with Tpetra except for BlockCrsTpetra object that are not available directly but there is an Xpetra wrapper around it.
 Additional blocked operators are available in Xpetra. These operators are currently used to partition systems of equations based on the physics they represent. This can be extended to partition a system based on different criteria, however no overlapping is currently available.
 
 ### Write general code
@@ -21,3 +21,6 @@ Use the Xpetra Factory classes to create objects. The reason for this design is 
 Xpetra_UseShortNames.hpp is used to define types for Matrix, Map, Multivector, etc… but already templates correctly. However be careful to be consistent if you decide to restrict yourself to a particular type while templating (see Semi-coarsening and Geometric coarsening that use '''double''' instead of '''Scalar''' for multivectors derived from coordinate quantities) as inconsistent templating will most likely generate error when Stokhos and Sacado are enabled.
 
 Xpetra::CrsMatrix represents row matrices, MueLu wants Matrix objects (not CrsMatrix) so we have a wrapper: CrsMatrixWrap that does the conversion.
+
+### Description of Xpetra objects
+### What's in a Map?
