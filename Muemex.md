@@ -67,7 +67,7 @@ to the cmake configure line.
 The additional linker flags specified in _Trilinos_EXTRA_LINK_FLAGS_ may slightly vary depending on the system and the exact configuration. But the given parameters may work for most Linux based systems.
 If you encounter an error message like _Target "muemex.mexa64" links to item "-Wl,-rpath-link,/opt/matlab/bin/glnxa64 " which has leading or trailing whitespace._  You have to add some options to the _Trilinos_EXTRA_LINK_FLAGS_ variable. At least adding _-lm_ should be safe and fix the error message.
 
-##BLAS & LAPACK Option #1: Static Builds
+## BLAS & LAPACK Option #1: Static Builds
 Trilinos does not play nicely with MATLAB's default LAPACK and BLAS on
 64-bit machines.
 If Muemex randomly crashes when you run with any Krylov method that
@@ -101,28 +101,24 @@ For csh / tcsh, do this
     setenv LD_PRELOAD <path>/libstdc++.so:<path>/libblas.so:<path>/liblapack.so
 
 
-##Running MATLAB
+## Running MATLAB
 
-Before you run MATLAB you have to make sure that MATLAB is using the same libraries that have been used for compiling \muemex.
-This includes the \texttt{libstdc++.so} and depending whether you turned on/off fortran also \texttt{libgfortran.so}. Please make sure that the correct libraries and paths are declared in the \texttt{LD\_PRELOAD} variable. You can refer to section \ref{sec:preload} to see how the \texttt{LD\_PRELOAD} variable is set.
+Before you run MATLAB you have to make sure that MATLAB is using the same libraries that have been used for compiling Muemex.
+This includes the libstdc++.so and depending whether you turned on/off fortran also libgfortran.so. Please make sure that the correct libraries and paths are declared in the LD_PRELOAD variable. You can refer to section \ref{sec:preload} to see how the LD_PRELOAD variable is set.
 
 For a 64 bit Linux system using the bash the command should look like
 
-\begin{lstlisting}
-export LD_PRELOAD=/usr/lib64/libstdc++.so.6:/usr/lib64/libgfortran.so.3:$LD_PRELOAD
-\end{lstlisting}
 
-to add the \texttt{libstdc++.so} and \texttt{libgfortran.so} to the existing \texttt{LD\_PRELOAD} variable. Then run the MATLAB executable in the same shell window.
+    export LD_PRELOAD=/usr/lib64/libstdc++.so.6:/usr/lib64/libgfortran.so.3:$LD_PRELOAD
 
-\begin{mycomment}
-Note, that this step is necessary even if you statically linked BLAS and LAPACK.
-\end{mycomment}
 
-If you are unsure which libraries have to be set in the \texttt{LD\_PRELOAD} variable you will find out latest if you start MATLAB and try to run \muemex. It will throw some error messages with the missing library names. For a 64 bit Linux system the standard libraries usually can be found in \texttt{/usr/lib64} or \texttt{/usr/lib} (for a 32 bit system).
+to add the libstdc++.so and libgfortran.so to the existing LD_PRELOAD variable. Then run the MATLAB executable in the same shell window. Note, that this step is necessary even if you statically linked BLAS and LAPACK.
 
-\section{Using \muemex}\label{sec:muemex:usage}
-\muemex is designed to be interfaced with via the MATLAB script
-\texttt{muelu.m}.  There are five modes in which \muemex can be run:
+If you are unsure which libraries have to be set in the LD_PRELOAD variable you will find out latest if you start MATLAB and try to run Muemex. It will throw some error messages with the missing library names. For a 64 bit Linux system the standard libraries usually can be found in /usr/lib64 or /usr/lib (for a 32 bit system).
+
+# Using Muemex
+Muemex is designed to be interfaced with via the MATLAB script
+muelu.m.  There are five modes in which Muemex can be run:
 \begin{enumerate}
 \item Setup Mode --- Performs the problem setup for \muelu.
   Depending on whether or not the \texttt{Linear Algebra} option is
