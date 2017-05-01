@@ -12,29 +12,28 @@ More than one problem can be set up simultaneously.
 To use \muemex, Trilinos must be configured with (at least) the
 following options:
 
-\begin{lstlisting}
-  export TRILINOS_HOME=/path/to/your/Trilinos/source/directory
-  cmake \
-      -D Trilinos_ENABLE_EXPLICIT_INSTANTIATION:BOOL=ON  \
-      -D Trilinos_ENABLE_Amesos:BOOL=ON \
-      -D Trilinos_ENABLE_Amesos2:BOOL=ON \
-      -D Amesos2_ENABLE_KLU2:BOOL=ON \
-      -D Trilinos_ENABLE_AztecOO:BOOL=ON \
-      -D Trilinos_ENABLE_Epetra:BOOL=ON \
-      -D Trilinos_ENABLE_EpetraExt:BOOL=ON \
-      -D Trilinos_ENABLE_Fortran:BOOL=OFF \
-      -D Trilinos_ENABLE_Ifpack:BOOL=ON \
-      -D Trilinos_ENABLE_Ifpack2:BOOL=ON \
-      -D Trilinos_ENABLE_MueLu:BOOL=ON \
-      -D Trilinos_ENABLE_Teuchos:BOOL=ON \
-      -D Trilinos_ENABLE_Tpetra:BOOL=ON \
-      -D TPL_ENABLE_MPI:BOOL=OFF \
-      -D TPL_ENABLE_MATLAB:BOOL=ON \
-      -D MATLAB_ROOT:STRING="<my matlab root>" \
-      -D MATLAB_ARCH:STRING="<my matlab os string>" \
-      -D Trilinos_EXTRA_LINK_FLAGS="-lrt -lm -lgfortran" \
-  ${TRILINOS_HOME}
-\end{lstlisting}
+    export TRILINOS_HOME=/path/to/your/Trilinos/source/directory
+    cmake \
+        -D Trilinos_ENABLE_EXPLICIT_INSTANTIATION:BOOL=ON  \
+        -D Trilinos_ENABLE_Amesos:BOOL=ON \
+        -D Trilinos_ENABLE_Amesos2:BOOL=ON \
+        -D Amesos2_ENABLE_KLU2:BOOL=ON \
+        -D Trilinos_ENABLE_AztecOO:BOOL=ON \
+        -D Trilinos_ENABLE_Epetra:BOOL=ON \
+        -D Trilinos_ENABLE_EpetraExt:BOOL=ON \
+        -D Trilinos_ENABLE_Fortran:BOOL=OFF \
+        -D Trilinos_ENABLE_Ifpack:BOOL=ON \
+        -D Trilinos_ENABLE_Ifpack2:BOOL=ON \
+        -D Trilinos_ENABLE_MueLu:BOOL=ON \
+        -D Trilinos_ENABLE_Teuchos:BOOL=ON \
+        -D Trilinos_ENABLE_Tpetra:BOOL=ON \
+        -D TPL_ENABLE_MPI:BOOL=OFF \
+        -D TPL_ENABLE_MATLAB:BOOL=ON \
+        -D MATLAB_ROOT:STRING="<my matlab root>" \
+        -D MATLAB_ARCH:STRING="<my matlab os string>" \
+        -D Trilinos_EXTRA_LINK_FLAGS="-lrt -lm -lgfortran" \
+    ${TRILINOS_HOME}
+
 
 Since \muemex supports both the Epetra and Tpetra linear algebra
 libraries, you have to have both enabled in order to build \muemex.
