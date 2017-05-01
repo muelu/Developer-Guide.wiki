@@ -40,31 +40,28 @@ libraries, you have to have both enabled in order to build MueMex.
 If you turn off either Epetra or Tpetra then you will run into an error message: __MueMex requires Epetra, Tpetra and MATLAB__.
 
 Most additional options can be specified as well.  It is important to
-note that \muemex does not work properly with MPI, hence MPI must be
-disabled in order to compile \muemex.  The MATLAB\_ARCH option is new to
+note that Muemex does not work properly with MPI, hence MPI must be
+disabled in order to compile Muemex.  The MATLAB_ARCH option is new to
 the cmake build system, and involves the MATLAB-specific architecture
 code for your system.  There is currently no automatic way to extract
 this, so it must be user-specified.  As of MATLAB 7.9 (R2009b), common
 arch codes are:
-\begin{center}
-\begin{tabular}{l|l}
-Code& OS\\
-\hline
-glnx86& 32-bit Linux (intel/amd)\\
-glnxa64& 64-bit Linux (intel/amd)\\
-maci64& 64-bit MacOS\\
-maci& 32-bit MacOS\\
-\end{tabular}
-\end{center}
+
+| Code | OS |
+| --- | --- |
+| glnx86 | 32-bit Linux (intel/amd) |
+| glnxa64 | 64-bit Linux (intel/amd) |
+| maci64 | 64-bit MacOS |
+| maci | 32-bit MacOS| 
 
 On 64-bit Intel/AMD architectures, Trilinos and all relevant TPLs
 (note: this includes BLAS and LAPACK)
 must be compiled with the \texttt{-fPIC} option.  This necessitates adding:
-\begin{lstlisting}
+
     -D CMAKE_CXX_FLAGS:STRING="-fPIC" \
     -D CMAKE_C_FLAGS:STRING="-fPIC" \
     -D CMAKE_Fortran_FLAGS:STRING="-fPIC" \
-\end{lstlisting}
+
 to the cmake configure line.
 
 The additional linker flags specified in \texttt{Trilinos\_EXTRA\_LINK\_FLAGS} may slightly vary depending on the system and the exact configuration. But the given parameters may work for most Linux based systems.
