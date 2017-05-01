@@ -18,7 +18,6 @@ Use the Xpetra Factory classes to create objects. The reason for this design is 
 
 ### Kokkos interface
 
-Tpetra has some Kokkos underneath it so you want to add Kokkos_DefaultNode.hpp
 Xpetra_UseShortNames.hpp is used to define types for Matrix, Map, Multivector, etc… but already templates correctly. However be careful to be consistent if you decide to restrict yourself to a particular type while templating (see Semi-coarsening and Geometric coarsening that use '''double''' instead of '''Scalar''' for multivectors derived from coordinate quantities) as inconsistent templating will most likely generate error when Stokhos and Sacado are enabled.
 
 Xpetra::CrsMatrix represents row matrices, MueLu wants Matrix objects (not CrsMatrix) so we have a wrapper: CrsMatrixWrap that does the conversion.
