@@ -1,6 +1,6 @@
 Note: These instructions are taken from the MueLu User's Guide, which should be viewed as the cannonical source of this information.
 
-MueMex is MueLu's interface to the MATLAB environment. It allows access
+Muemex is MueLu's interface to the MATLAB environment. It allows access
 to a limited set of routines either MueLu as a preconditioner,
 Belos as a solver and Epetra or Tpetra for data structures.
 It is designed to provide access to MueLu's aggregation and
@@ -9,7 +9,7 @@ setup and solve arbitrarily many problems, so long as memory suffices.
 More than one problem can be set up simultaneously.
 
 # Cmake Configure and Make
-To use \muemex, Trilinos must be configured with (at least) the
+To use Muemex, Trilinos must be configured with (at least) the
 following options:
 
     export TRILINOS_HOME=/path/to/your/Trilinos/source/directory
@@ -37,7 +37,7 @@ following options:
 
 Since MueMex supports both the Epetra and Tpetra linear algebra
 libraries, you have to have both enabled in order to build MueMex.
-If you turn off either Epetra or Tpetra then you will run into an error message: __MueMex requires Epetra, Tpetra and MATLAB__.
+If you turn off either Epetra or Tpetra then you will run into an error message: _MueMex requires Epetra, Tpetra and MATLAB_.
 
 Most additional options can be specified as well.  It is important to
 note that Muemex does not work properly with MPI, hence MPI must be
@@ -56,7 +56,7 @@ arch codes are:
 
 On 64-bit Intel/AMD architectures, Trilinos and all relevant TPLs
 (note: this includes BLAS and LAPACK)
-must be compiled with the \texttt{-fPIC} option.  This necessitates adding:
+must be compiled with the _-fPIC_ option.  This necessitates adding:
 
     -D CMAKE_CXX_FLAGS:STRING="-fPIC" \
     -D CMAKE_C_FLAGS:STRING="-fPIC" \
@@ -64,8 +64,8 @@ must be compiled with the \texttt{-fPIC} option.  This necessitates adding:
 
 to the cmake configure line.
 
-The additional linker flags specified in \texttt{Trilinos\_EXTRA\_LINK\_FLAGS} may slightly vary depending on the system and the exact configuration. But the given parameters may work for most Linux based systems.
-If you encounter an error message like \textit{Target "muemex.mexa64" links to item "-Wl,-rpath-link,/opt/matlab/bin/glnxa64 " which has leading or trailing whitespace.} you have to add some options to the \texttt{Trilinos\_EXTRA\_LINK\_FLAGS} variable. At least adding \texttt{-lm} should be safe and fix the error message.
+The additional linker flags specified in _Trilinos_EXTRA_LINK_FLAGS_ may slightly vary depending on the system and the exact configuration. But the given parameters may work for most Linux based systems.
+If you encounter an error message like _Target "muemex.mexa64" links to item "-Wl,-rpath-link,/opt/matlab/bin/glnxa64 " which has leading or trailing whitespace._ you have to add some options to the _Trilinos_EXTRA_LINK_FLAGS_ variable. At least adding \texttt{-lm} should be safe and fix the error message.
 
 \subsection{BLAS \& LAPACK Option \#1: Static Builds}
 Trilinos does not play nicely with MATLAB's default LAPACK and BLAS on
