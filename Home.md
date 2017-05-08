@@ -8,10 +8,19 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
 
 * [Introduction to Xpetra](https://github.com/muelu/Developer-Guide/wiki/Introduction-to-Xpetra) [**LB**]
    
-   * Find a jupyter notebook for Xpetra related training here
+   * Find a jupyter notebook for Xpetra related training [here](https://github.com/tawiesn/docker-images/blob/master/jupyter-cling-centos/xpetra_basics.ipynb). You can download the raw file [here](https://raw.githubusercontent.com/tawiesn/docker-images/master/jupyter-cling-centos/xpetra_basics.ipynb) and run it in your local jupyter installation. The document is released as part of SAND2017-4901 O.
 
-* First steps in MueLu [**TAW**]
-   * Link to jupyter notebooks
+     Alternatively, there is a docker container with all prerequisites preinstalled (Trilinos, jupyter, cling, LaTeX, etc.). [Here](http://www.tawiesn.de/blog/?x=entry:entry170408-231332) you can find all necessary information how to download and use the docker container.
+
+* First steps in MueLu: [**TAW; completed**]
+   * There are three jupyter notebook containing a basic introduction into software design and concepts of MueLu
+      1) Basics of MueLu::Level: Find it [here](https://github.com/tawiesn/docker-images/blob/master/jupyter-cling-centos/muelu_smoothers.ipynb) or download it from [here](https://raw.githubusercontent.com/tawiesn/docker-images/master/jupyter-cling-centos/muelu_levels.ipynb)
+      2) Basics of MueLu level smoothers: Find it [here](https://github.com/tawiesn/docker-images/blob/master/jupyter-cling-centos/muelu_levels.ipynb) or download it from [here](https://raw.githubusercontent.com/tawiesn/docker-images/master/jupyter-cling-centos/muelu_smoothers.ipynb)
+      2) Basics of MueLu::Hierarchy: Find it [here](https://github.com/tawiesn/docker-images/blob/master/jupyter-cling-centos/muelu_hierarchy.ipynb) or download it from [here](https://raw.githubusercontent.com/tawiesn/docker-images/master/jupyter-cling-centos/muelu_hierarchy.ipynb)
+
+     These documents are released as part of SAND2017-4901 O.
+
+     Please note: there is a docker container with all prerequisites preinstalled (Trilinos, jupyter, cling, LaTeX, etc.). [Here](http://www.tawiesn.de/blog/?x=entry:entry170408-231332) you can find all necessary information how to download and use the docker container.
 
 * [MueMex: The Matlab Interface to MueLu](https://github.com/muelu/Developer-Guide/wiki/Muemex) [**CMS; Completed**]
 
