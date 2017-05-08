@@ -7,7 +7,8 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
 ## Introduction
 
 * [Introduction to Xpetra](https://github.com/muelu/Developer-Guide/wiki/Introduction-to-Xpetra) [**LB**]
-   * Link to jupyter notebooks
+   
+   * Find a jupyter notebook for Xpetra related training here
 
 * First steps in MueLu [**TAW**]
    * Link to jupyter notebooks
