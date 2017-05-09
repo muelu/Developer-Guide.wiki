@@ -33,7 +33,7 @@ Run the checkin script (you must prepend the path to the script):
 checkin-test.py --ctest-timeout=600 --do-all -j 16 --push
 ```
 
-The ```do-all`` option causes a reconfigure/rebuild.  If the builds and tests all pass, the ```--push``` option causes a ```git push``` to the Trilinos repo.
+The ```--do-all``` option causes a reconfigure/rebuild.  If the builds and tests all pass, the ```--push``` option causes a ```git push``` to the Trilinos repo.
 
 ### Extras ###
 
