@@ -23,6 +23,7 @@ At a minimum, ```COMMON.config``` should contain the following entries:
 -D TPL_BLAS_LIBRARIES:PATH=/usr/local/lapack/rhel6/libblas.so
 -D TPL_LAPACK_LIBRARIES:PATH=/usr/local/lapack/rhel6/liblapack.so
 ```
+Adapt the paths if necessary.
 
 ### Step 3 ###
 
@@ -67,7 +68,7 @@ Your development repository is ```DEV:~/dev/Trilinos```
 ### Setting up the environment on CHECK ###
 To create the checkin repository:
 ```
-git clone software.sandia.gov:/space/git/Trilinos
+git clone git@github.com:trilinos/Trilinos.git
 ```
 
 To create an alias referring to your development repository (optional):
