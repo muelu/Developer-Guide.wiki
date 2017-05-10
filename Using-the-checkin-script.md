@@ -22,8 +22,18 @@ At a minimum, ```COMMON.config``` should contain the following entries:
 -D Trilinos_ENABLE_EXPLICIT_INSTANTIATION:BOOL=ON
 -D TPL_BLAS_LIBRARIES:PATH=/usr/local/lapack/rhel6/libblas.so
 -D TPL_LAPACK_LIBRARIES:PATH=/usr/local/lapack/rhel6/liblapack.so
+-D ParMETIS_LIBRARY_DIRS:PATH="${SEMS_PARMETIS_LIBRARY_PATH}"
+-D ParMETIS_INCLUDE_DIRS:PATH="${SEMS_PARMETIS_INCLUDE_PATH}"
+-D SuperLU_INCLUDE_DIRS:PATH="${SEMS_SUPERLU_INCLUDE_PATH}"
+-D SuperLU_LIBRARY_DIRS:PATH="${SEMS_SUPERLU_LIBRARY_PATH}"
+-D BoostLib_INCLUDE_DIRS:PATH="${SEMS_BOOST_INCLUDE_PATH}"
+-D BoostLib_LIBRARY_DIRS:PATH="${SEMS_BOOST_LIBRARY_PATH}"
+-D BOOST_INCLUDE_DIRS:PATH="${SEMS_BOOST_INCLUDE_PATH}"
+-D BOOST_LIBRARY_DIRS:PATH="${SEMS_BOOST_LIBRARY_PATH}"
+-D yaml-cpp_INCLUDE_DIRS:PATH="${SEMS_YAML_CPP_INCLUDE_PATH}"
+-D yaml-cpp_LIBRARY_DIRS:PATH="${SEMS_YAML_CPP_LIBRARY_PATH}"
 ```
-Adapt the paths if necessary.
+You will need to adapt the paths as necessary for the particular TPLS that you are using.
 
 ### Step 3 ###
 
