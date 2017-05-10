@@ -98,7 +98,7 @@ On CHECK:
  * run the check-in script
 ```
 git pull --rebase
-git pull dev develop #or git pull DEV:~/dev/Trilinos develop
+git pull --rebase dev develop #or git pull --rebase DEV:~/dev/Trilinos develop
 cd CHECKIN; ../checkin-test.py [your usual options]
 ```
 
