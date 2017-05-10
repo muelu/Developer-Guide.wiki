@@ -71,6 +71,11 @@ To create the checkin repository:
 git clone git@github.com:trilinos/Trilinos.git
 ```
 
+Switch to the development branch:
+```
+git checkout develop
+```
+
 To create an alias referring to your development repository (optional):
 ```
 git remote add dev DEV:~/dev/Trilinos
