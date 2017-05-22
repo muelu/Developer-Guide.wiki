@@ -29,7 +29,7 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
 * [Using git](https://github.com/muelu/Developer-Guide/wiki/Using-git) [**JHU**]
 
 * building
-   * SEMS modules
+   * [SEMS modules](https://github.com/muelu/Developer-Guide/wiki/sems)
    * required TPLs
    * cmake configuration
    * external resources
