@@ -1,0 +1,1 @@
+The easiest way to take advantage of the sems modules is to load them via `source /home/lberge/Research/Trilinos_checkin/cmake/load_sems_dev_env.sh`
