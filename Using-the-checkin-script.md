@@ -47,6 +47,8 @@ checkin-test.py --ctest-timeout=600 --do-all -j 16 --push
 
 The ```--do-all``` option causes a reconfigure/rebuild.  If the builds and tests all pass, the ```--push``` option causes a ```git push``` to the Trilinos repo.
 
+Note (LBV): even though you can modify the amount of timeout for the tests, it is the recommended policy to use the default --ctest-timeout=300, to avoid pushing a long test that could inadvertently block others that use the default timeout
+
 ### Extras ###
 
 To disable certain packages
