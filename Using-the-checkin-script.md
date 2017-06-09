@@ -7,7 +7,7 @@ The checkin script isn't necessary if you're making documentation changes.
 
 ### Step 1 ###
 
-Create the directory `CHECKIN`.  This directory can be anywhere.  If you create it in the root of your Trilinos source directory that contains the commits you want to check in, then you must add ```/CHECKIN``` to ```Trilinos/.gitignore```.
+Create the directory `CHECKIN`.  This directory can be anywhere.  If you create it in the root of your Trilinos source directory that contains the commits you want to check in, then you must add ```/CHECKIN``` to ```Trilinos/.gitignore```. Note (LBV): adding ```/CHECKIN``` to ```Trilinos/.git/info/exclude``` avoids modifying and pushing the ```Trilinos/.gitignore``` which can be useful for this type of local setup
 
 
 
