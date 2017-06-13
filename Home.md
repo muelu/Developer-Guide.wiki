@@ -44,7 +44,7 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
 * [Pushing code to the Trilinos repo with the checkin script](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script) [**JHU**]
    * basic checkin script setup
    * useful options
-   * using a remote machine to do the checkin
+   * [using a remote machine to do the checkin](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script#how-to-setup-separate-development-and-checkin-repositories)
    * [what to do if an unrelated test fails](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script#extras)
 
 ## Communication [**JHU**]
