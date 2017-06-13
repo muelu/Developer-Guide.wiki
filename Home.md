@@ -55,7 +55,7 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
      * teams
 
 ## Testing
- * how to write a unit test [**LBV**]
+ * [how to write a unit test](https://github.com/muelu/Developer-Guide/wiki/MueLu's-unit-tests) [**LBV**]
  * MueLu's cdash dashboard
      * different tracks (nightly, experimental, etc.)
  * how to set up nightly testing on a new machine
