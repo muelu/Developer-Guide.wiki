@@ -24,10 +24,12 @@ A few more useful macros to write unit-test are:
 ```
 The first macro handles the level of printing in the test, the second provides fine grained control of the explicit template instantiation of the test, the third macro is used to check whether the test is successful or not.
 
-Finally to ensure that your unit-test is properly compiled and included into the test-suite of MueLu you need to modify the ```CMakeLists.txt``` file. Mainly you need to add the path to your unit test source code to the SOURCES set, which is done as follows:
+To ensure that your unit-test is properly compiled and included into the test-suite of MueLu you need to modify the ```CMakeLists.txt``` file. Mainly you need to add the path to your unit test source code to the SOURCES set, which is done as follows:
 ```
 APPEND_SET(SOURCES
   path/to/myTest.cpp
 )
 ```
 This command can be guarded by an if statements when myTest.cpp depends on a particular package or TPL.
+
+Finally, keep in mind that most of these test are run by ```checkin-test.py``` and ```checkin-test-sems.py``` so ensure that your test, while verifying that all the tested functions work properly, the time spend in the test should be kept as short as possible.
