@@ -22,3 +22,4 @@ A few more useful macros to write unit-test are:
     MUELU_TESTING_LIMIT_SCOPE(Scalar,GlobalOrdinal,Node);
     TEST_EQUALITY(some logical test, expected output of the logical test)
 ```
+The first macro handles the level of printing in the test, the second provides fine grained control of the explicit template instantiation of the test, the third macro is used to check whether the test is successful or not.
