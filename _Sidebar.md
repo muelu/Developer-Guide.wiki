@@ -16,6 +16,6 @@ Mailing lists
 github issues
 
 ### Testing
-unit-tests  
+[unit-tests](https://github.com/muelu/Developer-Guide/wiki/unit_test)
 cdash dashboard  
 nightly tests  
