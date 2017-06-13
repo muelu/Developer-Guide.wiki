@@ -6,7 +6,7 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
 
 ## Introduction
 
-* [Introduction to Xpetra](https://github.com/muelu/Developer-Guide/wiki/Introduction-to-Xpetra) [**LB**]
+* [Introduction to Xpetra](https://github.com/muelu/Developer-Guide/wiki/Introduction-to-Xpetra) [**LBV**]
    
    * Find a jupyter notebook for Xpetra related training [here](https://github.com/tawiesn/docker-images/blob/master/jupyter-cling-centos/xpetra_basics.ipynb). You can download the raw file [here](https://raw.githubusercontent.com/tawiesn/docker-images/master/jupyter-cling-centos/xpetra_basics.ipynb) and run it in your local jupyter installation. The document is released as part of SAND2017-4901 O.
 
@@ -45,7 +45,7 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
    * basic checkin script setup
    * useful options
    * using a remote machine to do the checkin
-   * what to do if an unrelated test fails
+   * [what to do if an unrelated test fails](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script#extras)
 
 ## Communication [**JHU**]
  * Mailing lists
