@@ -28,6 +28,10 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
 
 * [Using git](https://github.com/muelu/Developer-Guide/wiki/Using-git) [**JHU**]
 
+* code development
+   * adding a new file
+   * adding a new factory class
+
 * building
    * [SEMS modules](https://github.com/muelu/Developer-Guide/wiki/SEMS-modules)
    * required TPLs
