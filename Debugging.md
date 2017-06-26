@@ -34,66 +34,45 @@ You can uncomment the appropriate lines to get the desired print behavior during
 Quite often objects and data are wrapped with ```Teuchos::RCP``` for convenient memory management, however this might lead to very large error messages that make debugging hard. You can currently find [here](https://trilinos.org/docs/dev/packages/teuchos/doc/html/TeuchosMemoryManagementSAND.pdf) a manual for ```Teuchos::RCP``` with information on debugging in section 5.11. I am pasting here what is in my opinion the most useful piece of code regarding RPC debugging:
 ```
 ***
-*** Warning! The following Teuchos::RCPNode objects were c
-reated but have
-*** not been destroyed yet.  A memory checking tool may compla
-in that these
+*** Warning! The following Teuchos::RCPNode objects were created but have
+*** not been destroyed yet.  A memory checking tool may complain that these
 *** objects are not destroyed correctly.
 ***
-*** There can be many possible reasons that this might occur i
-ncluding:
+*** There can be many possible reasons that this might occur including:
 ***
-***   a) The program called abort() or exit() before main() was
-finished.
-***      All of the objects that would have been freed through dest
-ructors
-***      are not freed but some compilers (e.g. GCC) will still cal
-l the
-***      destructors on static objects (which is what causes this
-message
+***   a) The program called abort() or exit() before main() was finished.
+***      All of the objects that would have been freed through destructors
+***      are not freed but some compilers (e.g. GCC) will still call the
+***      destructors on static objects (which is what causes this message
 ***      to be printed).
 ***
-***   b) The program is using raw new/delete to manage some obje
-cts and
-***      delete was not called correctly and the objects not delet
-ed hold
+***   b) The program is using raw new/delete to manage some objects and
+***      delete was not called correctly and the objects not deleted hold
 ***      other objects through reference-counted pointers.
 ***
-***   c) This may be an indication that these objects may be invo
-lved in
-***      a circular dependency of reference-counted managed obj
-ects.
+***   c) This may be an indication that these objects may be involved in
+***      a circular dependency of reference-counted managed objects.
 ***
 0: RCPNode (map_key_void_ptr=0x4a3ff50)
-Information = {T=A, ConcreteT=A, p=0x4a3ff50, has_owners
-hip=1}
+Information = {T=A, ConcreteT=A, p=0x4a3ff50, has_ownership=1}
 RCPNode address = 0x4a3ffa8
 insertionNumber = 23
 1: RCPNode (map_key_void_ptr=0x4a40548)
-Information = {T=B, ConcreteT=B, p=0x4a40548, has_owners
-hip=1}
+Information = {T=B, ConcreteT=B, p=0x4a40548, has_ownership=1}
 RCPNode address = 0x4a405f0
 insertionNumber = 24
-NOTE: To debug issues, open a debugger, and set a break point i
-n the function where the
-the RCPNode object is first created to determine the context
-where the object first
-gets created.  Each RCPNode object is given a unique insertio
-nNumber to allow setting
+NOTE: To debug issues, open a debugger, and set a break point in the function where the
+the RCPNode object is first created to determine the context where the object first
+gets created.  Each RCPNode object is given a unique insertionNumber to allow setting
 breakpoints in the code.  For example, in GDB one can perform:
-1) Open the debugger (GDB) and run the program again to get upd
-ated object addresses
-2) Set a breakpoint in the RCPNode insertion routine when the
-desired RCPNode is first
-inserted.  In GDB, to break when the RCPNode with insertionNu
-mber==3 is added, do:
-(gdb) b ’Teuchos::RCPNodeTracer::addNewRCPNode( [TAB] [
-ENTER]
+1) Open the debugger (GDB) and run the program again to get updated object addresses
+2) Set a breakpoint in the RCPNode insertion routine when the desired RCPNode is first
+inserted.  In GDB, to break when the RCPNode with insertionNumber==3 is added, do:
+(gdb) b ’Teuchos::RCPNodeTracer::addNewRCPNode( [TAB] [ENTER]
 (gdb) cond 1 insertionNumber==3 [ENTER]
 3) Run the program in the debugger.  In GDB, do:
 (gdb) run [ENTER]
-4) Examine the call stack when the prgoram breaks in the funct
-ion addNewRCPNode(...)
+4) Examine the call stack when the prgoram breaks in the function addNewRCPNode(...)
 ```
 
 # Debugging in parallel
