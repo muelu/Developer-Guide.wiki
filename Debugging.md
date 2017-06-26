@@ -15,4 +15,21 @@ If you are using multiple breakpoints in the same run you can purposely set a va
 To catch exceptions use:  
 ```(gdb) catch throw```
 
+## Trilinos specific debugging
+```Teuchos``` has some advanced printing capabilities and MueLu relies on it to print with various levels of details, see ```src/MueCentral/MueLu_VerbosityLevel.hpp``` for more details. I personally like to use the following in my code:  
+```
+    // Print from all processes
+    RCP<Teuchos::FancyOStream> fancy = Teuchos::fancyOStream(Teuchos::rcpFromRef(std::cout));
+    fancy->setShowAllFrontMatter(false).setShowProcRank(true);
+    Teuchos::FancyOStream& out  = *fancy;
+    // // Print from a particular rank
+    // const int procRank = Teuchos::GlobalMPISession::getRank();
+    // Teuchos::oblackholestream blackhole;
+    // std::ostream& out = ( procRank == 0 ? std::cout : blackhole );
+    // // Do not print anything
+    // Teuchos::oblackholestream blackhole;
+    // std::ostream& out = blackhole;
+```  
+You can uncomment the appropriate lines to get the desired print behavior during run time. You could be fancier and use an environment variable to activate the right print level without recompiling.
+
 # Debugging in parallel
