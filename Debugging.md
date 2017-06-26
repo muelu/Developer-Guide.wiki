@@ -53,6 +53,7 @@ Quite often objects and data are wrapped with ```Teuchos::RCP``` for convenient 
 ***   c) This may be an indication that these objects may be involved in
 ***      a circular dependency of reference-counted managed objects.
 ***
+
 0: RCPNode (map_key_void_ptr=0x4a3ff50)
 Information = {T=A, ConcreteT=A, p=0x4a3ff50, has_ownership=1}
 RCPNode address = 0x4a3ffa8
@@ -61,17 +62,22 @@ insertionNumber = 23
 Information = {T=B, ConcreteT=B, p=0x4a40548, has_ownership=1}
 RCPNode address = 0x4a405f0
 insertionNumber = 24
+
 NOTE: To debug issues, open a debugger, and set a break point in the function where the
 the RCPNode object is first created to determine the context where the object first
 gets created.  Each RCPNode object is given a unique insertionNumber to allow setting
 breakpoints in the code.  For example, in GDB one can perform:
+
 1) Open the debugger (GDB) and run the program again to get updated object addresses
+
 2) Set a breakpoint in the RCPNode insertion routine when the desired RCPNode is first
 inserted.  In GDB, to break when the RCPNode with insertionNumber==3 is added, do:
 (gdb) b ’Teuchos::RCPNodeTracer::addNewRCPNode( [TAB] [ENTER]
 (gdb) cond 1 insertionNumber==3 [ENTER]
+
 3) Run the program in the debugger.  In GDB, do:
 (gdb) run [ENTER]
+
 4) Examine the call stack when the prgoram breaks in the function addNewRCPNode(...)
 ```
 
