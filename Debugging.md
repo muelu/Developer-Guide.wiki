@@ -6,7 +6,8 @@ Run GDB with input arguments:
 
 If you need to break somewhere try:  
 ```(gdb) b myFile.cpp:lineWhereToStop```  
-sometime this might not work due to dynamic libraries that are not loaded, so you can try putting a first break point in main.cpp and then adding more specific break points from there.
+sometime this might not work due to dynamic libraries that are not loaded, so you can try putting a first break point in main.cpp and then adding more specific break points from there. You can also make a specific break points conditional on an expression with the following syntax
+```cond breakpoint# conditional-expression```
 
 To catch exceptions use:  
 ```(gdb) catch throw```
