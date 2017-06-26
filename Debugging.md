@@ -30,6 +30,7 @@ To catch exceptions use:
     // Teuchos::oblackholestream blackhole;
     // std::ostream& out = blackhole;
 ```  
-You can uncomment the appropriate lines to get the desired print behavior during run time. You could be fancier and use an environment variable to activate the right print level without recompiling.
+You can uncomment the appropriate lines to get the desired print behavior during run time. You could be fancier and use an environment variable to activate the right print level without recompiling.  
+Quite often objects and data are wrapped with ```Teuchos::RCP``` for convenient memory management, however this might lead to very large error messages that make debugging hard. You can currently find [here](https://trilinos.org/docs/dev/packages/teuchos/doc/html/TeuchosMemoryManagementSAND.pdf) a manual for ```Teuchos::RCP``` with information on debugging in section 5.11
 
 # Debugging in parallel
