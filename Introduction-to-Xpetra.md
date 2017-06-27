@@ -27,3 +27,6 @@ Xpetra::CrsMatrix represents row matrices, MueLu wants Matrix objects (not CrsMa
 Maps can be thought of, in a global sense, as list of triplets (LID, GID, PID), where LID is a local ID, GID is a global ID and PID is a processor ID. Basically it tells you if a given processor owns a GID and how that GID is converted into an LID.  
 You can print a Map to a file using ```Xpetra::IO<SC,LO,GO,NO>::Write``` and you will notice that you get a list pairs (GID, PID), where the pairs are ordered by LID. 
 > As maps describe the parallel layout of your data must be careful while creating maps at mistakes there will results in often non trivial bugs!
+
+#### Going from map to map: importer/exporter
+The importer and exporter objects allow us to change the parallel data layout such that one object created with ```mapA``` can be filled with the data of a source object that is laid out according to ```mapB```.
