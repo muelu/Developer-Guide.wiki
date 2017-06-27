@@ -88,4 +88,5 @@ inserted.  In GDB, to break when the RCPNode with insertionNumber==3 is added, d
 
 ```mpirun -n 2 xterm -hold -e gdb --args ./MueLu_ScalingTestParamList.exe [test args]```  
 or this is if you want to run some commands at startup:  
-```mpirun -np 2 xterm -hold -e gdb -x /tmp/gdb-cmd --args ./MueLu_ScalingTestParamList.exe [test args]```
+```mpirun -np 2 xterm -hold -e gdb -x /tmp/gdb-cmd --args ./MueLu_ScalingTestParamList.exe [test args]```  
+Check your version of gdb. According to this [post](http://stackoverflow.com/a/15051109), for gcc 4.8.5 and higher, you must use gdb 7.5 or compile with the additional option "-gdwarf-2".
