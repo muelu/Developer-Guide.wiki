@@ -85,6 +85,7 @@ inserted.  In GDB, to break when the RCPNode with insertionNumber==3 is added, d
 
 ## Using gdb
 > Note, you must use bash. Be sure that the SHELL environment is set to bin/bash.
+
 ```mpirun -n 2 xterm -hold -e gdb --args ./MueLu_ScalingTestParamList.exe [test args]```  
 or this is if you want to run some commands at startup:  
 ```mpirun -np 2 xterm -hold -e gdb -x /tmp/gdb-cmd --args ./MueLu_ScalingTestParamList.exe [test args]```
