@@ -99,6 +99,11 @@ Notes:
  * ```git remote add``` adds a remote repository that you can either push to or pull from.
  * ```git remote add``` can also be used on the development repository to create an alias to the checkin repository
 
+Exclude the ```CHECKIN``` directory from git:
+```
+echo CHECKIN >> .git/info/exclude
+```
+
 ### Daily workflow ###
 
 On DEV: update repository first to avoid merging problems
