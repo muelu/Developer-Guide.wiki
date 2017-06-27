@@ -88,10 +88,14 @@ inserted.  In GDB, to break when the RCPNode with insertionNumber==3 is added, d
 
 ```mpirun -n 2 xterm -hold -e gdb --args ./MueLu_ScalingTestParamList.exe [test args]```  
 or this is if you want to run some commands at startup:  
-```mpirun -np 2 xterm -hold -e gdb -x /tmp/gdb-cmd --args ./MueLu_ScalingTestParamList.exe [test args]```  
+```
+mpirun -np 2 xterm -hold -e gdb -x /tmp/gdb-cmd --args ./MueLu_ScalingTestParamList.exe [test args]
+```  
 Check your version of gdb. According to this [post](http://stackoverflow.com/a/15051109), for gcc 4.8.5 and higher, you must use gdb 7.5 or compile with the additional option "-gdwarf-2".
 
 ## Using Valgrind
 To spawn a gdb session in a new xterm when valgrind detects an error:  
-```mpirun -np 2 valgrind --leak-check=full --show-reachable=yes --db-attach=yes --db-command="xterm -geometry 120x50 -hold -e gdb -nw %f %p" ./MueLu_Driver.exe --nx=5 --ny=5 --notimings --xml=tiny.xml```  
+```
+mpirun -np 2 valgrind --leak-check=full --show-reachable=yes --db-attach=yes --db-command="xterm -geometry 120x50 -hold -e gdb -nw %f %p" ./MueLu_Driver.exe --nx=5 --ny=5 --notimings --xml=tiny.xml
+```  
 If you use the gdb Text User Interface (TUI), the only way I know of setting a reasonably sized window is to specify it with the ```-geometry``` flag.
