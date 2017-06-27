@@ -29,4 +29,4 @@ You can print a Map to a file using ```Xpetra::IO<SC,LO,GO,NO>::Write``` and you
 > As maps describe the parallel layout of your data must be careful while creating maps at mistakes there will results in often non trivial bugs!
 
 #### Going from map to map: importer/exporter
-The importer and exporter objects allow us to change the parallel of layout data such that one object created with ```mapA``` can be filled with the data of a source object that was created with ```mapB```.
+The importer and exporter objects allow us to change the parallel of layout data such that one object created with ```mapA``` can be filled with the data of a source object that was created with ```mapB```. This concept is used in MueLu to obtain ghost data when necessary and also to have algorithm that separate the treatment of data from the treatment of the data layout.
