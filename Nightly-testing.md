@@ -1,0 +1,1 @@
+MueLu test results are sent to muelu-regression@software.sandia.gov.  An additional email is sent to developers that summarize results on the MueLu test machine ```geminga```.
