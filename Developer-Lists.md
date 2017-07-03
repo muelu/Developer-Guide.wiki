@@ -1,1 +1,1 @@
-The MueLu developer email list is muelu-developers@software.sandia.gov.  You can subscribe by asking @jhux2, @csiefer2, or @rstumin.  Emails from nonmembers will be moderated.
+The MueLu developer email list is muelu-developers@software.sandia.gov.  You can subscribe by sending a request to muelu-developers-join@software.sandia.gov.  Emails from nonmembers will be moderated.
