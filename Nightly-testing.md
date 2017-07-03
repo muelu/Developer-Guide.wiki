@@ -1,4 +1,7 @@
-There are two main MueLu test emails:
+MueLu cdash test results are reported to muelu-regression@software.sandia.gov as follows:
 
-1. Dashboard results from the MueLu clean track are sent to muelu-regression@software.sandia.gov.  This may be multiple emails in a single day (although you can always switch to digest mode).  To subscribe to this list, send an email to muelu-regression-join@software.sandia.gov.
-1. A single daily email summarize results on the MueLu test machine ```geminga```.  To subscribe to this list, send a request to muelu-developers@software.sandia.gov.
+1. Results from the MueLu clean and continuous tracks.  This may result in multiple emails in a single day (although you can always switch to digest mode).
+1. A single summary email with results from the MueLu test machine ```geminga```.
+1. To subscribe, send an email to muelu-regression-join@software.sandia.gov.
+
+It is possible to receive the geminga summary email without subscribing to muelu-regression.  Talk to ```jhu``` if you're interested in this option.
