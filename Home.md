@@ -54,8 +54,7 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
  * Mailing lists
      * [Developer lists](https://github.com/muelu/Developer-Guide/wiki/developer-lists)
      * [Nightly testing results](https://github.com/muelu/Developer-Guide/wiki/Nightly-testing)
- * github issues (e.g., bug reporting)
-     * teams
+ * [Github](https://github.com/muelu/Developer-Guide/wiki/using-github)
 
 ## Testing
  * [how to write a unit test](https://github.com/muelu/Developer-Guide/wiki/MueLu's-unit-tests) [**LBV**]
