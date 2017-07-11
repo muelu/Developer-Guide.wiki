@@ -12,7 +12,7 @@ building
 [checking code](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script)  
 
 ### Communication
-Mailing lists  
+[Mailing lists](https://github.com/muelu/Developer-Guide/wiki/developer-lists)  
 github issues
 
 ### Testing
