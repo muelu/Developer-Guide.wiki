@@ -81,6 +81,22 @@ inserted.  In GDB, to break when the RCPNode with insertionNumber==3 is added, d
 4) Examine the call stack when the prgoram breaks in the function addNewRCPNode(...)
 ```
 
+## Using Eclipse
+1. Click 'Run->Debug Configurations...'
+2. Select 'C/C++ Application' and add a new application
+3. Configure the new application
+  a) Add a unique name
+  b) Tab 'Main': 
+    - select the project and the debug executable
+    - select 'Disable auto build'
+  c) Tab 'Arguments':
+    - Add all command line arguments to 'Program arguments'
+    - Select working directory (i.e. the directory with the executable)
+4. Click 'Apply'
+5. Click 'Run'
+
+To re-run the debugger, just execute the debug configuration again.
+
 # Debugging in parallel
 
 ## Using gdb
