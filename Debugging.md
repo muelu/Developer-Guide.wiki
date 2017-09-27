@@ -85,11 +85,11 @@ inserted.  In GDB, to break when the RCPNode with insertionNumber==3 is added, d
 1. Click 'Run->Debug Configurations...'
 2. Select 'C/C++ Application' and add a new application
 3. Configure the new application
-  a) Add a unique name
-  b) Tab 'Main': 
+  - Add a unique name
+  - Tab 'Main': 
     - select the project and the debug executable
     - select 'Disable auto build'
-  c) Tab 'Arguments':
+  - Tab 'Arguments':
     - Add all command line arguments to 'Program arguments'
     - Select working directory (i.e. the directory with the executable)
 4. Click 'Apply'
@@ -123,11 +123,11 @@ Configure Eclipse to allow attaching Eclipse's GUI for gdb to your parallel prog
 1. Click 'Run->Debug Configurations...'
 2. Select 'C/C++ Attach to Application' and add a new application
 3. Configure the new application
-  a) Add a unique name
-  b) Tab 'Main': 
+  - Add a unique name
+  - Tab 'Main': 
     - select the project and the debug executable
     - select 'Disable auto build'
-  c) Tab 'Debugger':
+  - Tab 'Debugger':
     - check 'Non-stop mode'
     - check 'Automatically debug forked processes'
 4. Click 'Apply'
