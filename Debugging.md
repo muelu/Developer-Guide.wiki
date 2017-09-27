@@ -100,3 +100,24 @@ To spawn a gdb session in a new xterm when valgrind detects an error:
 mpirun -np 2 valgrind --leak-check=full --show-reachable=yes --db-attach=yes --db-command="xterm -geometry 120x50 -hold -e gdb -nw %f %p" ./MueLu_Driver.exe --nx=5 --ny=5 --notimings --xml=tiny.xml
 ```  
 If you use the gdb Text User Interface (TUI), the only way I know of setting a reasonably sized window is to specify it with the ```-geometry``` flag.
+
+## Using Eclipse
+
+Configure Eclipse to allow attaching Eclipse's GUI for gdb to your parallel programme:
+1. Click 'Run->Debug Configurations...'
+2. Select 'C/C++ Attach to Application' and add a new application
+3. Configure the new application
+  a) Add a unique name
+  b) Tab 'Main': 
+    - select the project and the debug executable
+    - select 'Disable auto build'
+  c) Tab 'Debugger':
+    - check 'Non-stop mode'
+    - check 'Automatically debug forked processes'
+4. Click 'Apply'
+
+Run the debugger:
+1. Insert ```MueLu::Utilities<Scalar,LocalOrdinal,GlobalOrdinal,Node>::PauseForDebugger()``` in your ```main()``` routine to stop for attaching the debugger. Compile!
+2. Execute programme from command line as usual. It will pause to attach the debugger.
+3. Start your debug configuration in Eclipse from 'Run->Debug Configurations...'. Wait for it to be fully setup.
+4. Hit any key in the terminal.
