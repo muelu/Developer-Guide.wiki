@@ -11,3 +11,4 @@ To add new source files, these steps have to be done:
   2. `APPEND_GLOB(SOURCES path/to/folder/*.cpp)`
   3. `TRILINOS_CREATE_CLIENT_TEMPLATE_HEADERS(${DIR}/path/to/folder NOSIERRABJAM)`
 * Add the `factoryName` to `muelu/src/Interface/MueLu_FactoryFactory_decl.hpp` to have it recognized in the xml files
+* Add new parameters to `muelu/doc/UserGuide/masterList.xml` and run the script `muelu/doc/UserGuide/update_params.sh`, this will generate the necessary entries for your new parameters to be recognized in the easy xml format
