@@ -7,7 +7,7 @@ MueLu
 
 ### Developer environment
 [using git](https://github.com/muelu/Developer-Guide/wiki/Using-git)  
-building  
+[building]()  
 [debugging](https://github.com/muelu/Developer-Guide/wiki/Debugging)  
 [checking code](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script)  
 
