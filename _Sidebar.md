@@ -13,7 +13,7 @@ MueLu
 
 ### Communication
 [Mailing lists](https://github.com/muelu/Developer-Guide/wiki/developer-lists)  
-github issues
+[github issues](https://github.com/muelu/Developer-Guide/wiki/github-issues)
 
 ### Testing
 [unit-tests](https://github.com/muelu/Developer-Guide/wiki/MueLu's-unit-tests)  
