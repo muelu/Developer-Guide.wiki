@@ -17,5 +17,5 @@ github issues
 
 ### Testing
 [unit-tests](https://github.com/muelu/Developer-Guide/wiki/MueLu's-unit-tests)  
-cdash dashboard  
+[cdash dashboard](https://github.com/muelu/Developer-Guide/wiki/CDash-dashboard)  
 nightly tests  
