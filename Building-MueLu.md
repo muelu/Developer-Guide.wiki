@@ -28,3 +28,4 @@ to experiment with the `kokkos` refactored version of MueLu the following option
 > Note: to access experimental features one need the following configuration flag `-D   MueLu_ENABLE_Experimental=ON \` but this is discouraged unless you are currently developing new capabilities in MueLu
 
 # Actual build and install
+Once CMake has configured Trilinos with MueLu successfully you only need to run `make -j n` to compile MueLu and `make install -j n` to install Trilinos.
