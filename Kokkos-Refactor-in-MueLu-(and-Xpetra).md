@@ -8,13 +8,13 @@ The goal of this section is to defined constraints that the refactored code need
 
 The goal is to have all of MueLu, including the kokkos refactored code, to build with both the Epetra stack and the Tpetra stack. In practice this means that a good chunk of the refactored code needs to be guarded with the following pre-processor instructions:
 
+in Xpetra
 ```
 #ifdef HAVE_XPETRA_KOKKOS_REFACTOR
 #ifdef HAVE_XPETRA_TPETRA
 ```
-
-or
-
+in MueLu
 ```
 #ifdef HAVE_MUELU_KOKKOS_REFACTOR
 ```
+this allow us to write code that uses Kokkos but builds when Tpetra is disabled. One problem arising from this approach is that Xpetra objects typically need to implement stubs that throw errors when the underlying linear algebra is Epetra.
