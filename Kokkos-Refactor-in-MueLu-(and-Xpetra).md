@@ -3,3 +3,7 @@ MueLu relies heavily on Xpetra to provide a multigrid package that can work both
 # What are the build/run requirements of refactored code
 
 The goal of this section is to defined constraints that the refactored code needs to comply with but also what additional freedom is granted in to refactored code vs. "regular" code.
+
+## Build requirements
+
+The goal is to have all of MueLu including the refactored build with both the Epetra stack and the Tpetra stack.
