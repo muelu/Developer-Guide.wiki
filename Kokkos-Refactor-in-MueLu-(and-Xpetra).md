@@ -6,4 +6,15 @@ The goal of this section is to defined constraints that the refactored code need
 
 ## Build requirements
 
-The goal is to have all of MueLu including the refactored build with both the Epetra stack and the Tpetra stack.
+The goal is to have all of MueLu, including the kokkos refactored code, to build with both the Epetra stack and the Tpetra stack. In practice this means that a good chunk of the refactored code needs to be guarded with the following precompiler instructions:
+
+```
+#ifdef HAVE_XPETRA_KOKKOS_REFACTOR
+#ifdef HAVE_XPETRA_TPETRA
+```
+
+or
+
+```
+#ifdef HAVE_MUELU_KOKKOS_REFACTOR
+```
