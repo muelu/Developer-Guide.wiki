@@ -20,3 +20,4 @@ in MueLu
 this allow us to write code that uses Kokkos but builds when Tpetra is disabled. One problem arising from this approach is that Xpetra objects typically need to implement stubs that throw errors when the underlying linear algebra is Epetra. It is also our philosophy that the Epetra path in Xpetra should not depend on Tpetra at all and vice-versa.
 
 ## Run requirements
+The Kokkos refactor branches of Xpetra and MueLu are not meant to run with an underlying Epetra linear algebra, only Tpetra supports fully the new features enable with the Kokkos refactor. For this reason examples, tests and unit tests that employ the Kokkos refactor are not tested with `linAlgebra=Epetra`.
