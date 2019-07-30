@@ -44,11 +44,13 @@ Github markdown doesn't provide anyway of generating TOC's on individual pages. 
    * [gdb](https://github.com/muelu/Developer-Guide/wiki/Debugging#debugging-in-serial)
    * [parallel](https://github.com/muelu/Developer-Guide/wiki/Debugging#debugging-in-parallel)
 
-* [Pushing code to the Trilinos repo with the checkin script](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script) [**JHU**]
-   * [basic checkin script setup](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script#preparing-to-run-the-checkin-script)
-   * [useful options](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script#how-to-setup-separate-development-and-checkin-repositories)
-   * [using a remote machine to do the checkin](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script#how-to-setup-separate-development-and-checkin-repositories)
-   * [what to do if an unrelated test fails](https://github.com/muelu/Developer-Guide/wiki/Using-the-checkin-script#extras)
+* To contribute to the Trilinos repository,
+    1. clone the repository
+    1. create a feature branch
+    1. implement you condtribution
+    1. commit locally to your feature branch
+    1. push your feature branch to GitHub
+    1. open a pull request against `develop`
 
 ## Communication [**JHU**]
  * Mailing lists
