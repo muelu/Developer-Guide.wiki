@@ -5,7 +5,8 @@ Explanations and instructions on how to track common memory defects in MueLu
 One such tools is the address sanitizer library that can be linked against at compilation time to keep track of memory leaks, uninitialized memory, out-of-bound access...
 
 ## Requirements
-Of course you need a clang compiler to use the clang address sanitizer, at the time of writing `clang/7.0.1` is used through the sems modules. Below is a minimal configuration script that enables the sanitizer at build and link time.
+Of course you need a clang compiler to use the clang address sanitizer, at the time of writing `clang/7.0.1` is used through the sems modules.
+You also need to tell clang to instrument the code and to link against the sanitizer library. Below is a minimal configuration script that enables the sanitizer at build and link time.
 
 ```
 CXX_WARNINGS_CLANG="-Wall -Wno-vla -Wno-pragmas -Wno-unknown-pragmas -Wno-unused-local-typedefs -Wno-deprecated-declarations -Wno-address -Wno-inline -DTRILINOS_HIDE_DEPRECATED_HEADER_WARNINGS -fsanitize=address -fno-omit-frame-pointer"
