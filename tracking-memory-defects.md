@@ -53,6 +53,13 @@ cmake \
   ${TRILINOS_SOURCE} 2>&1 | tee ${TRILINOS_BUILD_ROOT}/sanitizer/configure_sanitizer.log
 ```
 
+## Example output
+Once the build a build of trilinos has been perform, simply running an example will generate a stack trace if a memory misuse is detected. I recommend however to suppress the output from memory issues in mpi and opal in order to get a more readable report. To suppress output from specific libraries you need to set the following environment variable `export LSAN_OPTIONS=suppressions=/path/to/sippression/file/ASAN.supp` and you can find an example of a suppression file below.
 
+```
+[lberge@trappist Trilinos_lucbv_builds]$ cat ASAN.supp
+leak:libopen-pal
+leak:libmpi
+```
 
 # Using valgrind
