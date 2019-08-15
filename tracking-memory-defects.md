@@ -44,7 +44,7 @@ cmake \
   -D   MueLu_ENABLE_Experimental=ON \
   -D   MueLu_ENABLE_Kokkos_Refactor=ON \
   -D   MueLu_ENABLE_Kokkos_Refactor_Use_By_Default=ON \
-  -D   MueLu_CXX_FLAGS="${CXX_WARNINGS_CLANG}" \
+  -D   MueLu_CXX_FLAGS="${CXX_WARNINGS_CLANG}" \                 <---- this is somewhat redundant but allows to set flag such as -Werror in MueLu only
   -D Trilinos_ENABLE_Xpetra=ON \
   -D   Xpetra_ENABLE_TESTS=ON \
   -D   Xpetra_ENABLE_Experimental=ON \
