@@ -8,7 +8,7 @@ One such tools is the address sanitizer library that can be linked against at co
 Of course you need a clang compiler to use the clang address sanitizer, at the time of writing `clang/7.0.1` is used through the sems modules. See below a list of modules loaded to perform the build.
 
 ```
-[lberge@trappist basic]$ module list
+[lberge@trappist muelu]$ module list
 Currently Loaded Modulefiles:
   1) sems-env                   3) sems-clang/7.0.1           5) sems-cmake/3.12.2
   2) sems-gcc/5.3.0             4) sems-openmpi/1.10.1        6) sems-ninja_fortran/1.8.2
