@@ -20,3 +20,4 @@ MueLu
 [unit-tests](https://github.com/muelu/Developer-Guide/wiki/MueLu's-unit-tests)  
 [cdash dashboard](https://github.com/muelu/Developer-Guide/wiki/CDash-dashboard)  
 nightly tests  
+[memory checks](https://github.com/muelu/Developer-Guide/wiki/tracking-memory-defects)
