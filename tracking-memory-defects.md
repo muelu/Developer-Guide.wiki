@@ -1,1 +1,3 @@
-Explanations and instructions to use clang's address sanitizer tool to track memory leaks and other defects in code.
+Explanations and instructions on how to track common memory defects in MueLu
+
+# Using clang tools
