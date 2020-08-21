@@ -35,4 +35,4 @@ APPEND_SET(SOURCES
 ```
 This command can be guarded by CMake ```if``` statements when ```myTest.cpp``` depends on a particular package or TPL.
 
-Finally, keep in mind that most of these test are run by ```checkin-test.py``` and ```checkin-test-sems.py``` so ensure that your test, while verifying that all the tested functions work properly, the time spend in the test should be kept as short as possible.
+Finally, keep in mind that most of these test are run by y the pull request auto-tester. So, please ensure that your test, while verifying that all the tested functions work properly, the time spend in the test should be kept as short as possible.
